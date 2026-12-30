@@ -1,0 +1,20 @@
+SMARTDOCS – MEET J
+AI TRANSCRIPT LINKS
+
+Prepared by: Tejasri
+
+1. Scope Writer
+Description: Explored the Scope Writer agent and generated a seven-part draft Scope of Work.
+
+2. Bid Comparator
+Description: Tested bid comparison using ITB 270026 – Underground Boring and Conduit Installation Services.
+
+3. Compliance Navigator
+Description: Tested specialist-agent routing and policy-library responses.
+
+
+AI tools used:
+- PublicBuyer.ai / Jay
+- ChatGPT
+
+Note: Transcript links can be added if shareable links are available. Screenshots are retained as supporting evidence.
